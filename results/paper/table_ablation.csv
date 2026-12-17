@@ -1,0 +1,9 @@
+config,MAE
+Q1 Kalman,27.56
+Full model,18.79
+No lagged noise calibration,52.52
+No deceleration asymmetry,36.77
+No warm-up,30.46
+No Bayesian shrinkage,28.99
+No long-run variance factor,20.81
+No nested rate weight,18.44

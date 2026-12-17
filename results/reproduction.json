@@ -1,0 +1,10 @@
+{
+  "weekly_parity_sites": 12,
+  "forecast_origins": 343,
+  "forecast_predictions": 686,
+  "matched_alarms": 101,
+  "max_prediction_absolute_difference_weeks": 2.6716406864579767e-12,
+  "reference_head_count": 34,
+  "pvgis_download_hours": 8760,
+  "pvgis_endpoint": "https://re.jrc.ec.europa.eu/api/v5_3/tmy"
+}

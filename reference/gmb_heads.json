@@ -1,0 +1,606 @@
+{
+  "1e446a581d7933f0fc610da487bacfd6471daee225b29e0d5c60f2c0e541df15": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.956863080701945,
+      4.6,
+      1.1,
+      8.258435469637122
+    ]
+  },
+  "88826db45a21a8f9de11a0899b61ea5285291d7fe59f2595524e7c2d29cc5a0f": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.929331123558967,
+      4.6,
+      1.1,
+      13.86565148147423
+    ]
+  },
+  "c4c6d8184cabfaf0155b97fc02544a3beb617456410498bfea77b38fd7099a23": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.779839739252022,
+      -4.994291226856357,
+      1.1,
+      -1.2571643679992162
+    ]
+  },
+  "bdf8448b85b8b2a70d401631ae90f1340a8bb2e053d46574aac9e3f64c7b2517": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.971576508231638,
+      4.6,
+      1.1,
+      12.639604302432863
+    ]
+  },
+  "4fac48890df6b57e9f7ff3509e9de662583a75e09eefcd263c65cfd585a9686f": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.960124730498232,
+      4.6,
+      1.1,
+      16.805830400318705
+    ]
+  },
+  "d898d7f234114f8287f25ee6e82057c8eaa4956f9e8f6eb23f6494a29dbe41cc": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      5.113492696576324,
+      0.6080194692497103,
+      1.1,
+      -2.622156961049439
+    ]
+  },
+  "c0d0f9e9dfc9ab1ed56ea08f7135a8b402aa685111c14bbeb4ed84a599c4de7a": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.9631656899611745,
+      4.6,
+      1.1,
+      17.463715585937294
+    ]
+  },
+  "2c02b3a8b1c250780cf614b579b23d10715c98653b93e07ccd264def03eeebdf": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.923710839872428,
+      4.6,
+      1.099023101747293,
+      19.93239565503233
+    ]
+  },
+  "74cb72ada3a828a323d0039600b7cab1e32c4a3b8b74d1d4e85c0b23505f5f30": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.964321699791471,
+      4.6,
+      1.1,
+      15.604499022797597
+    ]
+  },
+  "7e560b870bbb84d8e0b3d012e7b3f648c819738f72106aa0652a3c3b9b83c8ee": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.924680701445674,
+      4.6,
+      1.0134863294358156,
+      12.723234399254332
+    ]
+  },
+  "5acd59db2cb83faca17733e39c3f9c8213331ad7f0f118fbfc9f7ef05ce4f6dd": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      -4.978461132329122,
+      4.6,
+      1.1,
+      10.551935659245215
+    ]
+  },
+  "4e3c57938267e83f254c3f8709bb5acba1ef235c7c8a2fbd877a14f90e2fd95d": {
+    "source_sites": [
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      2.291862387758462,
+      4.6,
+      1.1,
+      -20.0
+    ]
+  },
+  "d0f324106017394082bc315da15dd18dbc354a64dade8293ec05b8cd7ced4f80": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      5.065937715136689,
+      0.6685301696098515,
+      1.1,
+      -2.493509909638219
+    ]
+  },
+  "961f698718b7e5ae5efc71337cd43af7d868c459aff3fec9823ed0737c6c9dae": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      2.787975363603755,
+      4.6,
+      1.1,
+      -9.855188477315107
+    ]
+  },
+  "affcec7fa5fc4f765dc1058ea191623be5888d92368492baa46b5f06e3c62f4a": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      5.18307758891381,
+      0.5587599583402457,
+      1.1,
+      -2.9226610693762325
+    ]
+  },
+  "4c41819c996625de2e838e1130f816cb979f76bc468e477fe49bc3790d7dddd1": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.868682737762558,
+      4.6,
+      0.9596817802976357,
+      -10.337480159108
+    ]
+  },
+  "88788fade7cc2f43d5a2f68db68b8edc2db1f1bf41da8743059d756fb6b3c6de": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      -4.994194940528344,
+      4.6,
+      1.1,
+      -0.9823141210817303
+    ]
+  },
+  "bd65de2cd9051e34fe6e5dad20d05bc8d1fdd61b0fa23928575127f9fd832f3b": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.773307699218836,
+      0.012562047123596341,
+      1.1,
+      -2.6849824602554233
+    ]
+  },
+  "42605903c4585bf0976f455c8747516d4f3b8d5ba15163133a29b2bbf52ed58c": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      2.030855485425163,
+      4.6,
+      1.1,
+      -20.0
+    ]
+  },
+  "956984b8739ebc329707299d08aef33e9610cd40baefe2aa5d191689100b9e00": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.936435400079816,
+      0.33374968122649495,
+      1.1,
+      -1.751144940170268
+    ]
+  },
+  "d402dc65bbb3a8140b5c49b707aff9b6f9818561dbde1fc4a0908c06c626c2eb": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      5.020020160160783,
+      -4.9870970172732045,
+      1.1,
+      -1.2362607043872638
+    ]
+  },
+  "af2bb592bb59c6ffd27800190263bbf4cb99f5735082e24d8c334e3ac92b5c24": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.836210157633374,
+      -4.18866095056851,
+      1.1,
+      -1.2799058521410773
+    ]
+  },
+  "b682a1319ba529678fd7c49d8ccf4d67b1f22366c26781089e752b4c569dc625": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      -4.970474912921421,
+      4.6,
+      1.0673590724997102,
+      20.0
+    ]
+  },
+  "1dfefa1f29c62b874c7c7be5370f6bc938184786cb7f613720ec63f56dceb3cc": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_20",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.492361213217618,
+      0.5686037960580447,
+      0.7222498270036495,
+      -2.4868223523742423
+    ]
+  },
+  "3e3b5a9422f9ebce087f914988c37b24b0b8b8c3d741755a1252ae8b0352fd57": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      2.143697352005117,
+      4.6,
+      1.1,
+      -20.0
+    ]
+  },
+  "b58d6a992416edd311346c4e8e7b4d0f0aec39ea2fc3c4641891f950c3155217": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.975674495912058,
+      4.6,
+      1.1,
+      4.4163814272549455
+    ]
+  },
+  "38aa8bb10de70ef19ec483db26d5508b633b83a61730245c6df9618cd6162f11": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_3",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      -4.874838407119602,
+      4.6,
+      1.0578374674360769,
+      0.8382735806281163
+    ]
+  },
+  "b16f693ae9aa8a5941f0c835cf7cfc2106bbd6206c9f43ac7189a36882a1cd2b": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.031937135549699,
+      -5.0,
+      0.42490584445652996,
+      -1.256170019499494
+    ]
+  },
+  "29307f8fd33fb17074d5dfbce7972f187222cc42351cd5e95224e848177b4a0d": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      1.8628047550247178,
+      4.6,
+      1.1,
+      -20.0
+    ]
+  },
+  "6a576218171a2987a7703ad1e38fcf88ef64560dbceed24e5da6316ff8add742": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      4.643499643245303,
+      0.6129009902113395,
+      0.785550304010258,
+      -2.3402456703074805
+    ]
+  },
+  "1585cf4cb9c0c01281158b7deb3fa43da584b5d69b5af5a4a2c93266a08f4f7c": {
+    "source_sites": [
+      "DKA_site_11",
+      "DKA_site_12",
+      "DKA_site_14",
+      "DKA_site_16A",
+      "DKA_site_20",
+      "DKA_site_23"
+    ],
+    "parameters": [
+      2.3368716469650113,
+      4.6,
+      1.1,
+      -20.0
+    ]
+  },
+  "f9c91a9b14e5a227b63f8c58cdfd4fca9d6dc455f4fd64a87e0b699bf43c9ba0": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_8"
+    ],
+    "parameters": [
+      2.3470919484397763,
+      4.6,
+      0.811263834706464,
+      -19.127306294409337
+    ]
+  },
+  "46162e65cd70cd968e8a3cca66786b755c8c3736d9e31c707bba8a1dc1e7c4d6": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_12",
+      "DKA_site_13",
+      "DKA_site_16A",
+      "DKA_site_19",
+      "DKA_site_23",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      -4.943686247105382,
+      4.6,
+      1.07141827509752,
+      -6.38576723846058
+    ]
+  },
+  "8d4f058da4f6394c5c63fbc61e895fe7a5fc1e6637c3df6872fc12835965a1bf": {
+    "source_sites": [
+      "DKA_site_10",
+      "DKA_site_11",
+      "DKA_site_13",
+      "DKA_site_14",
+      "DKA_site_19",
+      "DKA_site_20",
+      "DKA_site_3"
+    ],
+    "parameters": [
+      4.501178306426196,
+      -4.8873230533715875,
+      0.9921215309055486,
+      -0.016765152690425514
+    ]
+  }
+}

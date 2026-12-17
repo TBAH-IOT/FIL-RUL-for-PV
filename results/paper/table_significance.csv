@@ -1,0 +1,4 @@
+baseline,cells,wins,mean_MAE_glr,mean_MAE_baseline,median_diff,wilcoxon_p,ci_low,ci_high
+Q1,26,16,18.7926,27.5589,-2.5207,0.013,-31.8996,-3.3528
+CPD_Theristis,26,22,18.7926,90.0224,-8.1105,0.0002,-222.4922,-17.4076
+YoY_RdTools,26,24,18.7926,87.3261,-39.2597,0.0,-265.2646,-34.3511

@@ -1,0 +1,8 @@
+Dataset/*
+!Dataset/.gitkeep
+!Dataset/README.md
+runs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

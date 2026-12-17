@@ -1,0 +1,23 @@
+{
+ "version":"phase_measurement_validation_v1",
+ "date":"2026-12-05",
+ "definition":"Phase transition means material change in degradation RATE between approximately linear regimes. Pure level step, sensor offset, seasonal change, noise variance and outages are not rate-phase changes. Gradual transition/curvature reported separately. Physical true CP known only in controlled simulation; real teacher reference is retrospective proxy, not ground truth.",
+ "families":["constant_rate","stable_season","level_step","level_recovery","sensor_offset","season_amplitude","season_phase","noise_variance","temporary_outage","missing_block","rate_up","rate_down","rate_plus_level","gradual_transition","curvature"],
+ "positive_families":["rate_up","rate_down","rate_plus_level"],
+ "null_families":["constant_rate","stable_season","level_step","level_recovery","sensor_offset","season_amplitude","season_phase","noise_variance","temporary_outage","missing_block"],
+ "calibration_seeds":[870001,870002,870003,870004,870005,870006,870007,870008],
+ "test_seeds":[880001,880002,880003,880004,880005,880006,880007,880008,880009,880010,880011,880012,880013,880014,880015,880016],
+ "simulation":{"weeks":520,"score_start":156,"cp_center":260,"cp_jitter":26,"noise_sd":[0.002,0.008,0.015],"ar":[0.0,0.5,0.8],"season_amplitude":[0.01,0.025,0.05],"missing_fraction":0.05,"outlier_fraction":0.005},
+ "channels":["observation","causal_H1","oracle_latent"],
+ "channel_definition":"Same synthetic observation passed through fixed forward Kalman Q1 from existing pipeline. H1 hidden where original observation missing. Oracle latent is diagnostic noise-free input, never available on real deployment. No spline teacher/v3 in primary controlled benchmark; previous88daily/v3synthetics are a separate stress audit.",
+ "algorithms":["old_any","old_rate_typed","phase_nested"],
+ "new_phase":"Same fixed104window and6candidate lags as old detector. Compare joint level+rate break against the best level-step/shared-rate null across all candidate lags, rather than no-break null. The null chooses its own location. Pure rate alarm requires gain,z-rate,absolute/relative delta thresholds andpre/postcoverage>=80%,postRMSE<=2.5*baseline noise. Same causal confirmation/rearm mechanics. Old_rate_typed filters frozen old_any events by same rate magnitude/relative/z criteria without rewriting old event state.",
+ "phase":{"absolute_rate_change":0.005,"relative_rate_change":0.5,"z_rate":2.5,"minimum_segment_coverage":0.8,"maximum_post_noise_ratio":2.5},
+ "gain_grid":[6.0,12.0,24.0,48.0,96.0,192.0,1000000000000.0],
+ "calibration":"Select smallest phase gain per observation/H1 channel meeting null alarm rate<=0.25/year andlevel-only per-trace alarm probability<=0.10 on calibration seeds only. Positive recall andtest/real data never select cut. Last grid entry is explicit abstention fallback, not successful confirmation. Oracle-latent uses fixed gain12, diagnostic only.",
+ "matching":{"horizons":[13,26,52],"maximum_onset_error":13,"require_correct_direction":true,"one_to_one":true,"false_alarm":"Every scored alarm not assigned to a true rate event within52weeks is unmatched, including anticipations and repeats. Negative controls have no phase events. Exposure is monitored windows after156, not raw row count."},
+ "qualification":{"max_null_alarms_per_year":0.25,"max_level_false_probability":0.10,"min_recall26":0.80,"min_direction_accuracy52":0.80,"max_median_relative_rate_error":0.50,"decision":"Report point criteria andconservative95%seed-cluster CI criteria separately. Never retune aftertest. Latent channel not deployable."},
+ "real_reference":{"half_window":52,"minimum_segment":13,"absolute_rate_change":0.005,"relative_rate_change":0.5,"minimum_coverage":0.8,"R2":0.95,"RMSE":0.0015,"center_separation":52,"match_radius":26,"description":"Scan pre/post52teacher-q windows; require near-linear fits andrate shift; collapse consecutive candidates to peak centers. Center is an uncertain retrospective transition proxy, not a certified physical abrupt CP. Signed alarm-center lags are descriptive, not true detection delays."},
+ "bootstrap":{"draws":2000,"seed":20261205,"unit":"synthetic seed shared acrossfamilies"},
+ "limits":["Controlled finite family/noise domain; passing it does not certify real-site CP", "Real q andoracle input use future data, only scoring/diagnostic", "New nested detector is a prespecified comparator, not exhaustive detector search", "Previous88stress packs have known generator/teacher mismatch; stress truth is simulator latent only", "Same real cohort previously inspected; no RUL/gate tuning or claims from proxy agreement"]
+}
